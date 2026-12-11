@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "dripstone-trapdoor",
+	"version": "${version}",
+	"name": "Dripstone Trapdoor",
+	"description": "Gdy klapa nad naciekami (pointed dripstone) sie otworzy, nacieki automatycznie spadaja.",
+	"authors": ["you"],
+	"license": "MIT",
+	"environment": "*",
+	"mixins": ["dripstone-trapdoor.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
